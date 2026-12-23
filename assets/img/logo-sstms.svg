@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo SSTMS">
+  <circle cx="100" cy="100" r="94" fill="#ffffff" stroke="#133368" stroke-width="8"/>
+  <!-- Graduation cap -->
+  <polygon points="100,24 146,42 100,58 54,42" fill="#133368"/>
+  <path d="M70,48 L70,64 C70,71 130,71 130,64 L130,48 L100,58 Z" fill="#1b4487"/>
+  <line x1="142" y1="44" x2="142" y2="66" stroke="#133368" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="142" cy="69" r="4" fill="#133368"/>
+
+  <!-- Clock -->
+  <circle cx="96" cy="96" r="30" fill="#ffffff" stroke="#133368" stroke-width="6"/>
+  <circle cx="96" cy="73" r="2.2" fill="#133368"/>
+  <circle cx="119" cy="96" r="2.2" fill="#133368"/>
+  <circle cx="96" cy="119" r="2.2" fill="#133368"/>
+  <circle cx="73" cy="96" r="2.2" fill="#133368"/>
+  <line x1="96" y1="96" x2="84" y2="85" stroke="#133368" stroke-width="4" stroke-linecap="round"/>
+  <line x1="96" y1="96" x2="112" y2="84" stroke="#133368" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="96" y1="96" x2="108" y2="112" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="96" cy="96" r="4" fill="#133368"/>
+
+  <!-- Checklist card on right -->
+  <rect x="131" y="74" width="34" height="40" rx="6" fill="#ffffff" stroke="#133368" stroke-width="4.5"/>
+  <rect x="140" y="68" width="16" height="8" rx="3" fill="#133368"/>
+  <path d="M137,86 L140,89 L145,83" fill="none" stroke="#3b82f6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="149" y1="86" x2="159" y2="86" stroke="#133368" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M137,96 L140,99 L145,93" fill="none" stroke="#3b82f6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="149" y1="96" x2="159" y2="96" stroke="#133368" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M137,106 L140,109 L145,103" fill="none" stroke="#3b82f6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="149" y1="106" x2="159" y2="106" stroke="#133368" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Open Book -->
+  <path d="M40,130 C64,116 86,118 100,128 C114,118 136,116 160,130 L148,136 C128,125 110,126 100,134 C90,126 72,125 52,136 Z" fill="#3b82f6"/>
+  <path d="M46,136 C68,125 88,127 100,136 C112,127 132,125 154,136 L146,142 C126,134 110,135 100,141 C90,135 74,134 54,142 Z" fill="#133368"/>
+
+  <!-- SSTMS Text -->
+  <text x="100" y="168" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="30" fill="#133368" letter-spacing="1.5">SSTMS</text>
+  <line x1="58" y1="178" x2="142" y2="178" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+</svg>
